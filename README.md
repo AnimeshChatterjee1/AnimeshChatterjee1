@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @AnimeshChatterjee1
 - 👀 I’m interested in learning new things by applying them on projects.
-- 🌱 I’m currently a research intern at CSIR-CSIO
-- 💞️ I’m looking to collaborate on - any project. 
+- 🌱 I’m currently Working at CSIR-CSIO Chandigarh . My work focuses on VLM systems and edge deployment .
+- 💞️ I’m looking to collaborate on any project. 
 - 📫 How to reach me - https://www.linkedin.com/in/animesh-chatterjee-73784b220/
 
 <!---
