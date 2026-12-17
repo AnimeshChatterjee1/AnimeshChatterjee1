@@ -1,18 +1,7 @@
-# Animesh Chatterjee
+Hi, I'm Animesh. I work at CSIR-CSIO in Chandigarh on vision-language models and on getting models to run on edge devices.
 
-I work at CSIR-CSIO, Chandigarh, on vision-language models and getting models to run on edge devices.
+Most recently I exported YOLOv8 to ONNX and served it from a FastAPI container. The INT8 version runs about 1.5x faster than PyTorch on CPU for a 2-point drop in mAP: [yolo-onnx-api](https://github.com/AnimeshChatterjee1/yolo-onnx-api).
 
-## Selected work
+Older projects: a [conversational agent for interactive learning](https://github.com/AnimeshChatterjee1/LLM-Project) built on large language models, a [sign-language-to-speech translator](https://github.com/AnimeshChatterjee1/Emotion-Enhanced-Sign-Language-to-Speech-Translation) that detects emotion, and [notebooks from my quantum computing internship](https://github.com/AnimeshChatterjee1/Quantum-Computing) at CSIO.
 
-- **[yolo-onnx-api](https://github.com/AnimeshChatterjee1/yolo-onnx-api)**: YOLOv8n served with FastAPI and ONNX Runtime in Docker. The INT8 build runs about 1.5x faster than PyTorch on CPU, with a 2-point mAP drop.
-- **[LLM-Project](https://github.com/AnimeshChatterjee1/LLM-Project)**: context-aware conversational agents for interactive learning, built on large language models.
-- **[Emotion-Enhanced Sign Language to Speech](https://github.com/AnimeshChatterjee1/Emotion-Enhanced-Sign-Language-to-Speech-Translation)**: hand-gesture to speech translation with emotion detection.
-- **[Quantum-Computing](https://github.com/AnimeshChatterjee1/Quantum-Computing)**: quantum circuit and quantum SVM notebooks from my CSIR-CSIO internship.
-
-## Skills
-
-Python, PyTorch, ONNX / ONNX Runtime, FastAPI, Docker, Java, Solidity
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/animesh-chatterjee-73784b220/)
+You can find me on [LinkedIn](https://www.linkedin.com/in/animesh-chatterjee-73784b220/).
